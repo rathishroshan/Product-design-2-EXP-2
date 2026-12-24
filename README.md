@@ -15,7 +15,7 @@ TO DISGN THE GIVEN ELECTRICAL PRODUCT IN 3D ENVIRONMENT
 6. Create two circular holes of 10 mm diameter on the front base portion using the Pocket command.
 7. Draw two rectangular profiles at the bottom portion according to the given dimensions.
 8. Use the Pad command to create the two projecting support arms.
-9. Create circular holes of 10 mm diameter at the ends of both projecting arms using the Pocket command.
+9. Create circular holes of 10 mm diameter at the ends of both projecting arms using the Pocket command
 10. Apply the required inclined shapes to the projecting arms according to the side view.
 11. Maintain the specified dimensions and spacing as shown in the engineering drawing.
 12. Check all dimensions and save the completed 3D model.
